@@ -1,4 +1,4 @@
-import axios from "axios";
+
 let overlay = document.querySelector(".overlay");
 setTimeout(() => {
   overlay.classList.add("hide");
